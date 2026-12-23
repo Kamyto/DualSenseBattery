@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net462</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <RootNamespace>DualSenseBattery</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <ApplicationIcon>Assets\App.ico</ApplicationIcon>
+    <ApplicationManifest>App.manifest</ApplicationManifest>
+    <Version>2.0.0</Version>
+    <Product>DualSenseBattery</Product>
+    <AssemblyTitle>DualSenseBattery</AssemblyTitle>
+    <Company>Kamyto</Company>
+    <Copyright>Apache-2.0, based on neolit123/go-dualsense-battery</Copyright>
+    <NeutralLanguage>en</NeutralLanguage>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <EmbeddedResource Include="Assets\Dark\*.ico" LogicalName="dark/%(Filename)" />
+    <EmbeddedResource Include="Assets\Light\*.ico" LogicalName="light/%(Filename)" />
+  </ItemGroup>
+
+</Project>
