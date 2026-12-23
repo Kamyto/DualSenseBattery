@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.exe
+*.sha256
+_work
