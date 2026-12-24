@@ -11,8 +11,8 @@
     <Version>2.0.0</Version>
     <Product>DualSenseBattery</Product>
     <AssemblyTitle>DualSenseBattery</AssemblyTitle>
-    <Company>Kamyto</Company>
-    <Copyright>Apache-2.0, based on neolit123/go-dualsense-battery</Copyright>
+    <Company>Vaiiya</Company>
+    <Copyright>© 2026 Vaiiya, Apache-2.0, based on neolit123/go-dualsense-battery</Copyright>
     <NeutralLanguage>en</NeutralLanguage>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
